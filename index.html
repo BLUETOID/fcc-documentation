@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python Documentation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+     <nav id="navbar">
+      <header>Python Documentation</header>
+      <ul>
+        <li><a class="nav-link" href="#Introduction">Introduction</a></li>
+        <li>
+          <a class="nav-link" href="#Classes_and_Objects"
+            >Classes and Objects</a
+          >
+        </li>
+        <li>
+          <a class="nav-link" href="#The_init_Method"
+            >The init Method</a
+          >
+        </li>
+        <li><a class="nav-link" href="#The_str_Method">The str Method</a></li>
+        <li>
+          <a class="nav-link" href="#Creating_Methods">Creating Methods</a>
+        </li>
+        <li><a class="nav-link" href="#The_self_Parameter">Self Parameter</a></li>
+        </ul>
+    </nav>
+    <main class="main-doc" id="main-doc">
+        <section class="main-section" id="Introduction">
+            <header>Introduction</header>
+            <p>
+                <h3>What is OOP?</h3>
+                <strong>OOP</strong> stands for <strong>Object-Oriented Programming</strong><br>
+                Python is an object-oriented language, 
+                allowing you to structure your code using classes and objects for
+                better organization and reusability.
+            </p>
+            <p><strong>Benefits of OOP:</strong></p>
+            <ul>
+                <li>Encapsulation: Bundling data and methods that operate on the data within one unit (class).</li>
+                <li>Inheritance: Creating new classes based on existing ones to promote code reuse.</li>
+                <li>Polymorphism: Allowing different classes to be treated as instances of the same class through a common interface.</li>
+                <li>Abstraction: Hiding complex implementation details and exposing only the necessary parts.</li>
+                <li>Modularity: Breaking down a program into smaller, manageable, and independent sections.</li>
+            </ul>
+        </section>
+        <section class="main-section" id="Classes_and_Objects">
+            <header>
+                Classes and Objects
+            </header>
+            <p>Classes are blueprints for creating objects. An object is an instance of a class.</p>
+            <p>Example of a simple class definition:</p>
+            <p><code><div class="pre">
+class Dog:  
+    def __init__(self, name, age):
+        self.name = name
+        self.age = age
+
+            
+    def bark(self):
+        return "Woof!"
+            </code></div>
+        </section>
+        <section class="main-section" id="The_init_Method">
+            <header>
+                The init Method
+            </header>
+            <p>The __init__() method is a special method in Python classes. It is called when an object is created from a class and allows the class to initialize the attributes of the object.</p>
+            <p>Example of the __init__() method:</p>
+            <code><div class="pre">
+class Dog:
+    def __init__(self, name, age):
+        self.name = name
+        self.age = age
+            </code></div>
+        </section>
+        <section class="main-section" id="The_str_Method">
+            <header>
+                The str Method
+            </header>
+            <p>The __str__() method is a special method in Python classes that defines a string representation for an object. It is called when you use the print() function on an object or when you convert an object to a string.</p>
+            <p>Example of the __str__() method:</p>
+            <code><div class="pre">
+class Dog:
+    def __init__(self, name, age):
+        self.name = name
+        self.age = age
+
+    def __str__(self):
+        return f"Dog(name={self.name}, age={self.age})"
+            </code></div>
+        </section>
+        <section class="main-section" id="Creating_Methods">
+            <header>
+                Creating Methods
+            </header>
+            <p>Methods are functions defined within a class that operate on instances of the class. They can access and modify the object's attributes.</p>
+            <p>Example of creating a method:</p>
+            <code><div class="pre">
+class Dog:
+    def __init__(self, name, age):
+        self.name = name
+        self.age = age
+
+    def bark(self):
+        return "Woof!"
+            </code></div>
+        </section>
+        <section class="main-section" id="The_self_Parameter">
+            <header>
+                The self Parameter
+            </header>
+            <p>The <code>self</code> parameter is a reference to the current instance of the class. It is used to access variables that belong to the class.</p>
+            <p>Example of using the <code>self</code> parameter:</p>
+            <code><div class="pre">
+class Dog:
+    def __init__(self, name, age):
+        self.name = name
+        self.age = age
+
+    def bark(self):
+        return "Woof!"
+            </code></div>
+        </section>
+    </main>
+</body>
+
+</html>
